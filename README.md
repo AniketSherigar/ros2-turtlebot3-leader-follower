@@ -67,7 +67,7 @@ flowchart LR
 ```bash
 mkdir -p ~/ros2_ws/src
 cd ~/ros2_ws/src
-git clone [https://github.com/Anniii001/ros2-turtlebot3-leader-follower.git](https://github.com/Anniii001/ros2-turtlebot3-leader-follower.git)
+git clone [https://github.com/AniketSherigar/ros2-turtlebot3-leader-follower.git](https://github.com/AniketSherigar/ros2-turtlebot3-leader-follower.git)
 cd ~/ros2_ws
 colcon build --packages-select lab3pkg
 source install/setup.bash
